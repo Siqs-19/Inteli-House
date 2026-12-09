@@ -1,0 +1,33 @@
+ICONOS DE LA VENTANA "CASA"
+===========================
+Cambien cualquier imagen por la suya: guárdenla en esta carpeta (src/IMG) con el MISMO nombre.
+Formato PNG, cuadrado (por ejemplo 64x64 o 128x128). Se ajusta sola a 32x32 en pantalla.
+Si falta un archivo, esa tarjeta o botón se muestra solo con texto (no da error).
+
+Encabezado ........ casa.png
+
+Sensores (tarjetas)
+  Temperatura ..... sensor_temp.png
+  Movimiento ...... sensor_mov.png
+  Gas ............. sensor_gas.png
+  Luz ............. sensor_luz.png
+  Flama ........... sensor_flama.png
+  Nivel de agua ... sensor_agua.png
+  Distancia ....... sensor_dist.png
+  Arduino ......... sensor_conexion.png
+
+Actuadores (botones)
+  Sala ............ act_sala.png
+  Cocina .......... act_cocina.png
+  Habitación ...... act_habitacion.png
+  Baño ............ act_bano.png
+  Puerta .......... act_puerta.png
+  Garaje .......... act_garaje.png
+  Ventilador ...... act_ventilador.png
+  Buzzer .......... act_buzzer.png
+  Pantalla LCD .... act_lcd.png
+  LED de estado ... act_estado.png
+
+Los iconos actuales son de reemplazo, hechos solo para que la ventana se vea completa.
+Si quieren cambiar un nombre de archivo, está en los métodos mostrarSensores() y
+mostrarActuadores() de PanelCasa.java.
